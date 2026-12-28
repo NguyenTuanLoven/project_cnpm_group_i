@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 722" width="1240" height="722" role="img" aria-labelledby="fig-title fig-desc">
+  <title id="fig-title">Các lớp thiết kế bố cục và xem trước</title>
+  <desc id="fig-desc">Một bản nháp có nhiều mục, mỗi mục có tối đa một điều kiện hiển thị. Dịch vụ xem trước xử lý vai trò và bản ghi theo từng yêu cầu.</desc>
+  <rect width="1240" height="722" fill="#FFFFFF" />
+  <text id="v3" x="620.0" y="43" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#000000">Sơ đồ lớp</text>
+  <g transform="translate(0,-47)">
+    <rect id="v7" x="42" y="121" width="336" height="358" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" />
+    <rect id="v8" x="42" y="121" width="336" height="64" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" />
+    <text id="v9" x="210.0" y="147.14" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#000000">LayoutDraft</text>
+    <text id="v10" x="210.0" y="172.44" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#000000">erp.studio.layout.draft</text>
+    <text id="v11" x="58" y="216.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">− id : Integer</text>
+    <text id="v12" x="58" y="244.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">− owner_id : res.users</text>
+    <text id="v13" x="58" y="272.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">− company_id : res.company</text>
+    <text id="v14" x="58" y="300.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">− view_id : ir.ui.view</text>
+    <text id="v15" x="58" y="328.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">− base_revision : String</text>
+    <text id="v16" x="58" y="356.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">− version : Integer</text>
+    <text id="v17" x="58" y="384.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">− impact : Text</text>
+    <text id="v18" x="58" y="412.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">− request_key : String</text>
+    <rect id="v19" x="42" y="428" width="336" height="1" rx="0" fill="#000000" stroke="none" stroke-width="1.5" />
+    <text id="v20" x="58" y="458.62" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#000000">+ save_draft() : LayoutDraft</text>
+    <rect id="v22" x="487" y="121" width="310" height="282" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" />
+    <rect id="v23" x="487" y="121" width="310" height="64" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" />
+    <text id="v24" x="642.0" y="147.14" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#000000">LayoutItem</text>
+    <text id="v25" x="642.0" y="172.44" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#000000">Thành phần bố cục</text>
+    <text id="v26" x="503" y="216.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">− id : Integer</text>
+    <text id="v27" x="503" y="244.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">− draft_id : LayoutDraft</text>
+    <text id="v28" x="503" y="272.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">− field_id : ir.model.fields</text>
+    <text id="v29" x="503" y="300.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">− group_name : String</text>
+    <text id="v30" x="503" y="328.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">− position : Integer</text>
+    <text id="v31" x="503" y="356.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">− tab_order : Integer</text>
+    <text id="v32" x="503" y="384.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">− widget : String</text>
+    <rect id="v34" x="890" y="121" width="308" height="226" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" />
+    <rect id="v35" x="890" y="121" width="308" height="64" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" />
+    <text id="v36" x="1044.0" y="147.14" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#000000">VisibilityRule</text>
+    <text id="v37" x="1044.0" y="172.44" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#000000">Điều kiện hiển thị</text>
+    <text id="v38" x="906" y="216.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">− id : Integer</text>
+    <text id="v39" x="906" y="244.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">− item_id : LayoutItem</text>
+    <text id="v40" x="906" y="272.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">− source_field_id : ir.model.fields</text>
+    <text id="v41" x="906" y="300.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">− operator : String</text>
+    <text id="v42" x="906" y="328.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">− typed_value : JSON</text>
+    <g id="e43">
+      <line x1="378" y1="253" x2="487" y2="253" stroke="#000000" stroke-width="1.4" stroke-dasharray="none" />
+      <polygon points="378,253 390,246 402,253 390,260" fill="#000000" />
+    </g>
+    <text id="v44" x="387" y="238.44" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#000000">1</text>
+    <text id="v45" x="478" y="238.44" text-anchor="end" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#000000">0..*</text>
+    <g id="e46">
+      <line x1="797" y1="253" x2="890" y2="253" stroke="#000000" stroke-width="1.4" stroke-dasharray="none" />
+      <polygon points="797,253 809,246 821,253 809,260" fill="#000000" />
+    </g>
+    <text id="v47" x="806" y="238.44" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#000000">1</text>
+    <text id="v48" x="881" y="238.44" text-anchor="end" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#000000">0..1</text>
+    <rect id="v50" x="42" y="568" width="336" height="165" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" />
+    <rect id="v51" x="42" y="568" width="336" height="64" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" />
+    <text id="v52" x="210.0" y="594.14" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#000000">PreviewService</text>
+    <text id="v53" x="210.0" y="619.44" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#000000">Dịch vụ xem trước</text>
+    <rect id="v54" x="42" y="651" width="336" height="1" rx="0" fill="#000000" stroke="none" stroke-width="1.5" />
+    <text id="v55" x="58" y="681.62" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#000000">+ validate() : ValidationResult</text>
+    <text id="v56" x="58" y="712.62" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#000000">+ preview() : PreviewResult</text>
+    <g id="e57">
+      <line x1="210" y1="568" x2="210" y2="479" stroke="#000000" stroke-width="1.4" stroke-dasharray="10 8" />
+      <polyline points="203,555 210,568 217,555" fill="none" stroke="#000000" stroke-width="1.4" />
+    </g>
+    <text id="v58" x="224" y="519.28" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#000000">gọi validate()</text>
+  </g>
+</svg>

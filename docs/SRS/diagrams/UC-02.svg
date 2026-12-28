@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1130 765" width="1130" height="765" role="img" aria-labelledby="fig-title fig-desc">
+  <title id="fig-title">Ca sử dụng khi thiết kế biểu mẫu</title>
+  <desc id="fig-desc">STD-MF-02. Ca sử dụng. Bản nháp đề xuất cho Odoo 19 Community.</desc>
+  <rect width="1130" height="765" fill="#FFFFFF" />
+  <g id="n2">
+    <text x="565.0" y="43" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#000000">Sơ đồ ca sử dụng</text>
+  </g>
+  <g transform="translate(0,-40)">
+    <g id="system">
+      <rect x="317" y="114" width="771" height="655" rx="0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
+    </g>
+    <g id="n4">
+      <text x="702.5" y="153.14" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#000000">Thiết kế bố cục và xem trước</text>
+    </g>
+    <g id="designer">
+      <ellipse cx="152.0" cy="371.1666666666667" rx="19.166666666666668" ry="19.166666666666668" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
+      <path d="M 152.0 390.3333333333333 V 429.05 M 114 404.9 H 190 M 114 467 L 152.0 429.05 L 190 467" stroke="#000000" stroke-width="1.4" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    </g>
+    <g id="n5">
+      <text x="152" y="507.48" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#000000">Người thiết kế</text>
+    </g>
+    <g id="n6">
+      <text x="152" y="545.05" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">Có quyền cấu hình</text>
+      <text x="152" y="567.19" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">biểu mẫu đã chọn</text>
+    </g>
+    <g id="UC-01">
+      <ellipse cx="704.0" cy="225.0" rx="284.0" ry="48.0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
+      <text x="704" y="220.05" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">UC-01</text>
+      <text x="704" y="242.19" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">Chọn biểu mẫu và phiên bản nền</text>
+    </g>
+    <g id="n7">
+      <polyline points="190,404.9 420,225" stroke="#000000" stroke-width="1.4" fill="none" stroke-linejoin="round" />
+    </g>
+    <g id="UC-02">
+      <ellipse cx="704.0" cy="342.0" rx="284.0" ry="48.0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
+      <text x="704" y="337.05" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">UC-02</text>
+      <text x="704" y="359.19" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">Sắp xếp trường, nhóm, widget và thứ tự nhập</text>
+    </g>
+    <g id="n8">
+      <polyline points="190,404.9 420,342" stroke="#000000" stroke-width="1.4" fill="none" stroke-linejoin="round" />
+    </g>
+    <g id="UC-03">
+      <ellipse cx="704.0" cy="459.0" rx="284.0" ry="48.0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
+      <text x="704" y="454.05" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">UC-03</text>
+      <text x="704" y="476.19" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">Cấu hình điều kiện hiển thị</text>
+    </g>
+    <g id="n9">
+      <polyline points="190,404.9 420,459" stroke="#000000" stroke-width="1.4" fill="none" stroke-linejoin="round" />
+    </g>
+    <g id="UC-04">
+      <ellipse cx="704.0" cy="576.0" rx="284.0" ry="48.0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
+      <text x="704" y="571.05" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">UC-04</text>
+      <text x="704" y="593.19" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">Xem trước theo vai trò với bản ghi mẫu</text>
+    </g>
+    <g id="n10">
+      <polyline points="190,404.9 420,576" stroke="#000000" stroke-width="1.4" fill="none" stroke-linejoin="round" />
+    </g>
+    <g id="UC-05">
+      <ellipse cx="704.0" cy="693.0" rx="284.0" ry="48.0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
+      <text x="704" y="688.05" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">UC-05</text>
+      <text x="704" y="710.19" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">Lưu bản nháp kèm mô tả tác động</text>
+    </g>
+    <g id="n11">
+      <polyline points="190,404.9 420,693" stroke="#000000" stroke-width="1.4" fill="none" stroke-linejoin="round" />
+    </g>
+  </g>
+</svg>

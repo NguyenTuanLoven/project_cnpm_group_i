@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 686" width="1260" height="686" role="img" aria-labelledby="fig-title fig-desc">
+  <title id="fig-title">Các gói của add-on và dịch vụ Odoo</title>
+  <desc id="fig-desc">Sơ đồ gói UML đề xuất. Cả xem trước và lưu nháp đều phải kiểm tra quyền và điều kiện ở máy chủ.</desc>
+  <rect width="1260" height="686" fill="#FFFFFF" />
+  <g id="t2">
+    <text x="630.0" y="43" fill="#000000" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle">Sơ đồ gói</text>
+  </g>
+  <g transform="translate(0,-102)">
+    <g id="ui">
+      <path d="M84 198 v-22 h98 v22 H506 V314 H84 Z M84 198 h98" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" />
+    </g>
+    <g id="t4">
+      <text x="295.0" y="231.64" fill="#000000" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle">Giao diện  ·  views / static</text>
+    </g>
+    <g id="t5">
+      <text x="295.0" y="278.28" fill="#000000" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle">Chọn trường và hiển thị bản xem trước.</text>
+    </g>
+    <g id="web">
+      <path d="M754 198 v-22 h98 v22 H1176 V314 H754 Z M754 198 h98" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" />
+    </g>
+    <g id="t6">
+      <text x="965.0" y="231.64" fill="#000000" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle">Odoo  ·  web</text>
+    </g>
+    <g id="t7">
+      <text x="965.0" y="278.28" fill="#000000" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle">Giao diện và lời gọi đến máy chủ.</text>
+    </g>
+    <g id="service">
+      <path d="M84 417 v-22 h98 v22 H506 V533 H84 Z M84 417 h98" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" />
+    </g>
+    <g id="t8">
+      <text x="295.0" y="450.64" fill="#000000" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle">Dịch vụ  ·  services</text>
+    </g>
+    <g id="t9">
+      <text x="295.0" y="497.28" fill="#000000" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle">Kiểm tra cấu hình và lọc dữ liệu.</text>
+    </g>
+    <g id="security">
+      <path d="M754 417 v-22 h98 v22 H1176 V533 H754 Z M754 417 h98" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" />
+    </g>
+    <g id="t10">
+      <text x="965.0" y="450.64" fill="#000000" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle">Phân quyền  ·  security</text>
+    </g>
+    <g id="t11">
+      <text x="965.0" y="497.28" fill="#000000" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle">Quyền của người dùng và công ty.</text>
+    </g>
+    <g id="data">
+      <path d="M84 636 v-22 h98 v22 H506 V752 H84 Z M84 636 h98" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" />
+    </g>
+    <g id="t12">
+      <text x="295.0" y="669.64" fill="#000000" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle">Dữ liệu nháp  ·  models</text>
+    </g>
+    <g id="t13">
+      <text x="295.0" y="716.28" fill="#000000" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle">Lưu cấu hình và phiên bản nháp.</text>
+    </g>
+    <g id="base">
+      <path d="M754 636 v-22 h98 v22 H1176 V752 H754 Z M754 636 h98" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" />
+    </g>
+    <g id="t14">
+      <text x="965.0" y="669.64" fill="#000000" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle">Odoo  ·  base và ORM</text>
+    </g>
+    <g id="t15">
+      <text x="965.0" y="716.28" fill="#000000" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle">Đọc biểu mẫu, trường và quyền.</text>
+    </g>
+    <polyline points="506,251.9 754,251.9" stroke="#000000" fill="none" stroke-width="1.4" stroke-dasharray="9 5" />
+    <polyline points="742,257.9 754,251.9 742,245.9" stroke="#000000" fill="none" stroke-width="1.4" />
+    <g id="t17">
+      <text x="630.0" y="233.44" fill="#000000" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">dùng giao diện</text>
+    </g>
+    <polyline points="506,470.9 754,470.9" stroke="#000000" fill="none" stroke-width="1.4" stroke-dasharray="9 5" />
+    <polyline points="742,476.9 754,470.9 742,464.9" stroke="#000000" fill="none" stroke-width="1.4" />
+    <g id="t19">
+      <text x="630.0" y="452.44" fill="#000000" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">áp dụng quyền</text>
+    </g>
+    <polyline points="506,689.9 754,689.9" stroke="#000000" fill="none" stroke-width="1.4" stroke-dasharray="9 5" />
+    <polyline points="742,695.9 754,689.9 742,683.9" stroke="#000000" fill="none" stroke-width="1.4" />
+    <g id="t21">
+      <text x="630.0" y="671.44" fill="#000000" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">đọc và lưu qua ORM</text>
+    </g>
+    <polyline points="295.0,314 295.0,417.0" stroke="#000000" fill="none" stroke-width="1.4" stroke-dasharray="9 5" />
+    <polyline points="301.0,405.0 295.0,417.0 289.0,405.0" stroke="#000000" fill="none" stroke-width="1.4" />
+    <g id="t23">
+      <text x="309" y="355.94" fill="#000000" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start">xem trước</text>
+    </g>
+    <polyline points="295.0,636.0 295.0,533" stroke="#000000" fill="none" stroke-width="1.4" stroke-dasharray="9 5" />
+    <polyline points="289.0,545 295.0,533 301.0,545" stroke="#000000" fill="none" stroke-width="1.4" />
+    <g id="t25">
+      <text x="309" y="574.94" fill="#000000" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start">kiểm tra khi lưu</text>
+    </g>
+    <polyline points="965.0,533 965.0,636.0" stroke="#000000" fill="none" stroke-width="1.4" stroke-dasharray="9 5" />
+    <polyline points="971.0,624.0 965.0,636.0 959.0,624.0" stroke="#000000" fill="none" stroke-width="1.4" />
+    <g id="t27">
+      <text x="979" y="574.94" fill="#000000" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start">tham chiếu nhóm</text>
+    </g>
+    <polyline points="84,253.28 38,253.28 38,691.28 84,691.28" stroke="#000000" fill="none" stroke-width="1.4" stroke-dasharray="9 5" />
+    <polyline points="72,697.28 84,691.28 72,685.28" stroke="#000000" fill="none" stroke-width="1.4" />
+    <g id="t29">
+      <text x="48" y="357.94" fill="#000000" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start">gọi lưu nháp</text>
+    </g>
+  </g>
+</svg>

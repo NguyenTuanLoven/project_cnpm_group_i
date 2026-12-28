@@ -1,0 +1,21 @@
+# Biên bản rà soát thiết kế Sprint 3
+
+**Mẫu chuẩn bị họp · chưa ghi nhận cuộc họp đã diễn ra.** Sau buổi họp, lưu bản có ngày theo dạng `YYYY-MM-DD-sprint-03.md`. Ghi thời gian, hình thức họp, người chủ trì, người ghi biên bản và người tham dự thực tế.
+
+## Nội dung cần trình bày
+
+1. Tuấn và Thanh đi qua một tình huống từ chọn form đến lưu nháp. Mở [luồng màn hình](../SRS/diagrams/FLOW-02.svg) để giải thích nút quay lại sửa.
+2. Trung và Thịnh đối chiếu hai sơ đồ Sequence với lớp và dữ liệu. Mô tả vì sao R2 không nhận được Email và vì sao gửi lại yêu cầu không ghi trùng.
+3. Thái ghi rõ phần nào đã thống nhất, phần cần hỏi giảng viên và phần được phép triển khai trước.
+
+| Việc cần quyết định | Kết luận và căn cứ | Người theo dõi | Hạn thống nhất |
+|---|---|---|---|
+| Phạm vi nghiệm thu cả học phần | Chờ ý kiến giảng viên | Thái | Chưa chốt |
+| Biểu mẫu, widget, điều kiện và trường bắt buộc thử nghiệm | Chờ rà soát | Tuấn, Thanh | Chưa chốt |
+| Quyền R1/R2 và dữ liệu minh họa | Chờ rà soát | Thịnh | Chưa chốt |
+| Lưu phiên bản, khóa yêu cầu và xử lý xung đột | Chờ rà soát | Trung, Thịnh | Chưa chốt |
+| Vị trí add-on và phần bắt đầu code | Chờ rà soát | Thái | Chưa chốt |
+
+## Sau cuộc họp
+
+Ghi các PR đã xem, nội dung yêu cầu sửa, người nhận và ngày hẹn. Cập nhật [Fit–Gap](../SRS/Fit-Gap.md), [bảng truy vết](../SRS/Traceability.md) và [báo cáo](../reports/README.md). Không ghi quyết định thay cho người chưa xác nhận.

@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sơ đồ thiết kế • STD-MF-02</title>
+<style>
+:root{--ink:#000;--teal:#000;--muted:#000;--line:#000;--light:#fff;--paper:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:15px/1.5 "Segoe UI",Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+button,select{font:inherit;color:inherit;cursor:pointer}
+button,a,select{touch-action:manipulation}
+:focus-visible{outline:3px solid #000;outline-offset:2px}
+button:disabled{opacity:.4;cursor:default}
+h1,h2,h3,p,figure{margin:0}
+.mast{background:var(--ink);color:white;padding:16px clamp(18px,3.3vw,68px);display:flex;align-items:center;gap:16px}
+.mast svg{flex:none;color:#fff}
+.mast h1{font-size:clamp(18px,1.7vw,25px);line-height:1.25;letter-spacing:-.4px}
+.overline,.group h3,.meta{font-size:12px;font-weight:700;letter-spacing:1.1px;text-transform:uppercase}
+.overline{color:#fff;margin-bottom:3px}
+.stamp{margin-left:auto;border:1px solid #000;border-radius:0;padding:5px 11px;font-size:13px;color:#fff;white-space:nowrap}
+.layout{display:grid;grid-template-columns:260px minmax(0,1fr);gap:clamp(20px,2.6vw,46px);max-width:1840px;margin:auto;padding:24px clamp(18px,3.3vw,68px) 36px}
+aside{align-self:start;position:sticky;top:16px}
+aside h2{font-size:20px;letter-spacing:-.2px}
+.group{margin-top:20px}
+.group h3{font-size:11px;color:var(--muted);margin-bottom:6px}
+.group a{display:flex;align-items:center;gap:10px;line-height:1.3;padding:10px 9px 10px 10px;border-radius:0;border-left:3px solid transparent;margin-bottom:1px}
+.group a span{color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
+.group a:hover{background:#fff}
+.group a[aria-current]{background:#fff;border-color:var(--teal);font-weight:650;color:#000}
+.group a[aria-current] span{color:var(--teal)}
+.hint{font-size:13px;color:var(--muted);margin-top:20px;padding-top:15px;border-top:1px solid var(--line)}
+.picker{display:none}
+main{min-width:0}
+.heading,.toolbar,.row,.filelinks{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.heading,.toolbar{justify-content:space-between}
+.meta{letter-spacing:.6px;color:var(--teal);font-size:12px}
+.heading h2{font-size:clamp(22px,2vw,30px);line-height:1.25;letter-spacing:-.4px;margin:4px 0}
+.caption{margin:7px 0 18px;max-width:88ch;color:#000;font-size:16px}
+button,.filelinks a,select{background:var(--paper);border:1px solid #000;border-radius:0;min-height:36px;padding:6px 12px;font-size:14px;font-weight:600;display:inline-flex;justify-content:center;align-items:center}
+button:enabled:hover,.filelinks a:hover,select:hover{background:#fff;border-color:var(--teal)}
+.filelinks .source{color:white;background:var(--teal);border-color:var(--teal)}
+.filelinks .source:hover{background:#000}
+figure{border:1px solid #000;border-radius:0;overflow:hidden;background:var(--paper);box-shadow:none}
+.toolbar{padding:10px 13px;border-bottom:1px solid var(--line);background:#fff}
+.row{gap:5px}
+.scale{min-width:38px;font-size:21px;line-height:1;padding:4px 8px}
+#pct{min-width:48px;text-align:center;font-size:14px;font-variant-numeric:tabular-nums}
+#fit{margin-left:4px}
+.pagecount{font-variant-numeric:tabular-nums;font-size:14px;padding:0 6px;color:var(--muted)}
+.stage{position:relative;overflow:auto;max-height:calc(100dvh - 125px);min-height:120px;background:#fff;overscroll-behavior-x:contain}
+.stage img:not([hidden]){display:block;max-width:none;margin:auto;width:100%;height:auto}
+#err{padding:28px;overflow-wrap:anywhere;color:#000}
+figcaption{border-top:1px solid var(--line);padding:13px 17px;font-size:14px;color:#000;background:#fff}
+figcaption b{color:var(--teal);margin-right:8px}
+.note{margin-top:15px;font-size:13px;color:var(--muted)}
+code{color:#000;font-size:.96em}
+@media(max-width:1050px){.layout{grid-template-columns:209px minmax(0,1fr);gap:18px}.group a{font-size:14px;padding-left:6px}.group h3{font-size:10px;letter-spacing:.5px}.caption{font-size:15px}}
+@media(max-width:850px){.layout{display:block;max-width:none;padding-top:14px}aside{display:none}.picker{display:flex;align-items:center;gap:10px;margin-bottom:18px}.picker label{font-weight:650}.picker select{flex:1;min-width:0;max-width:100%;min-height:42px}.mast svg,.stamp{display:none}.overline{font-size:11px}.filelinks a,button{min-height:40px}.heading h2{font-size:23px}.toolbar{padding:9px}.meta{font-size:11px}.note{font-size:13px}.stage{max-height:76dvh}.caption{margin:10px 0 13px}}
+@media(max-width:620px){.layout{padding-inline:12px}.toolbar .row{width:100%;justify-content:space-between}.toolbar button{flex:auto}.filelinks{gap:6px}.filelinks a{padding-inline:9px}.picker label{position:absolute;clip-path:inset(100%)}.heading{display:block}.heading h2{margin-bottom:12px}.row button{font-size:13px}.row .scale{font-size:21px}.caption{font-size:14px}.mast{padding-inline:14px}.stage{min-height:80px}.group h3{font-size:12px}figcaption{padding:11px}}
+@media print{.mast,aside,.picker,.toolbar,.filelinks,.note{display:none!important}body{background:#fff}.layout{display:block;padding:0}figure{border:0;box-shadow:none}.stage{overflow:visible;max-height:none}.stage img{width:auto!important;max-width:100%;max-height:70vh}figcaption{background:white}.caption{margin:6px 0;font-size:13px}}
+.mast{background:white;color:black;border-bottom:1px solid black}.mast .overline,.mast .stamp{color:black;letter-spacing:0;text-transform:none}.stamp{border:none;padding:0}.group a[aria-current]{text-decoration:underline;text-underline-offset:3px}.group a:hover,.filelinks a:hover,button:enabled:hover{outline:1px solid black}.filelinks .source,.filelinks .source:hover{background:white;color:black}aside h2{font-size:18px}.group h3,.meta{letter-spacing:0;text-transform:none;font-size:14px}.hint,.note,figcaption,.caption{color:#000}.heading h2{font-size:23px}.stage{background:#fff}figure{box-shadow:none}.layout{padding-top:20px}.group a{padding-block:8px}.toolbar{background:white}.filelinks a,.toolbar button{font-weight:400}.mast h1{font-size:21px}.overline{font-weight:400}.hint{border:0}
+</style>
+</head>
+<body>
+<header class="mast">
+  
+  <div><p class="overline">Nhóm I CNPM &nbsp; / &nbsp; Studio trên Odoo 19 &nbsp; / &nbsp; STD-MF-02</p><h1>Thiết kế bố cục biểu mẫu và xem trước</h1></div>
+  <span class="stamp">Sprint 3 &nbsp; · &nbsp; Bản nháp đề xuất</span>
+</header>
+<div class="layout">
+  <aside>
+    <h2>Danh mục sơ đồ</h2>
+    <nav id="index" aria-label="Chọn sơ đồ"></nav>
+    <p class="hint">Mở tệp <strong>.drawio</strong> trong diagrams.net để chỉnh sửa. Xuất lại ảnh SVG cùng tên để cập nhật bản xem ở đây.</p>
+  </aside>
+  <main>
+    <div class="picker"><label for="picker">Sơ đồ</label><select id="picker"></select></div>
+    <div class="heading">
+      <div aria-live="polite" aria-atomic="true"><p class="meta" id="meta"></p><h2 id="name"></h2></div>
+      <div class="filelinks">
+        <a id="vector" target="_blank" rel="noopener">Mở SVG ↗</a>
+        <a id="source" class="source" download>Tải bản .drawio ↓</a>
+      </div>
+    </div>
+    <p id="desc" class="caption"></p>
+    <figure>
+      <div class="toolbar">
+        <div class="row" role="group" aria-label="Chuyển sơ đồ">
+          <button id="prev" aria-label="Sơ đồ trước">← Trước</button>
+          <span id="counter" class="pagecount"></span>
+          <button id="next" aria-label="Sơ đồ sau">Sau →</button>
+        </div>
+        <div class="row" role="group" aria-label="Kích thước sơ đồ">
+          <button class="scale" id="less" aria-label="Thu nhỏ">−</button>
+          <output id="pct" aria-label="Mức phóng to"></output>
+          <button class="scale" id="more" aria-label="Phóng to">+</button>
+          <button id="fit">Vừa ngang</button>
+          <button id="actual" aria-label="Xem ở kích thước gốc">100%</button>
+        </div>
+      </div>
+      <div id="stage" class="stage" role="region" tabindex="0" aria-label="Khu vực xem sơ đồ có thể cuộn">
+        <img id="pic" alt="">
+        <p id="err" role="alert" hidden></p>
+        <noscript>Bật JavaScript để dùng trình xem hoặc mở trực tiếp các ảnh SVG trong SRS/diagrams và SWD/diagrams.</noscript>
+      </div>
+      <figcaption><b>Khi rà soát</b><span id="review"></span></figcaption>
+    </figure>
+    <p class="note">Bản nháp Sprint 3. Biểu mẫu liên hệ <code>res.partner</code> và quyền mẫu R1, R2 là đề xuất để nhóm thảo luận. Các sơ đồ mô tả thiết kế dự kiến, chưa xác nhận kết quả chạy trên Odoo.</p>
+  </main>
+</div>
+<script>
+'use strict';
+const diagrams = [
+  ['SRS','CTX-02','Ngữ cảnh hệ thống','Thái','NIC-12',
+   'Người thiết kế gửi cấu hình và nhận lại bản xem trước. Sơ đồ ngữ cảnh xác định dữ liệu nào đi vào và ra khỏi chức năng STD-MF-02.',
+   'Ranh giới có dừng ở bản nháp và tách biệt bước duyệt, công bố của STD-MF-04 không?'],
+  ['SRS','UC-02','Ca sử dụng','Tuấn','NIC-8',
+   'Năm ca sử dụng mô tả những việc người thiết kế được phép làm, từ chọn biểu mẫu và phiên bản nền đến lưu nháp kèm mô tả tác động.',
+   'Vai trò được chọn khi xem trước có được phân biệt rõ với người đang thao tác không?'],
+  ['SRS','ACT-02','Hoạt động theo vai trò','Thanh','NIC-9',
+   'Hai làn tách thao tác của người thiết kế khỏi các bước kiểm tra trên máy chủ. Theo dõi nhánh từ chối quyền, vòng sửa cấu hình và cảnh báo trước khi lưu.',
+   'Nếu trường bắt buộc bị ẩn và chưa có giá trị, cảnh báo phải chặn duyệt nhưng vẫn cho phép lưu nháp.'],
+  ['SRS','FLOW-02','Luồng màn hình','Thanh','NIC-9',
+   'Bốn màn hình minh họa cách chọn biểu mẫu liên hệ, sắp xếp trường, xem với vai trò R2 và lưu nháp. Từ màn hình xem trước có thể quay lại sửa.',
+   'Đối chiếu cùng một liên hệ doanh nghiệp. R1 thấy Tên, Điện thoại và Email. R2 chỉ thấy Tên và Điện thoại.'],
+  ['SWD','PKG-02','Kiến trúc và các gói','Thái','NIC-12',
+   'Sơ đồ phân chia trách nhiệm giữa giao diện thiết kế, phần xử lý trên máy chủ và các thành phần Odoo mà tiện ích dự kiến sử dụng.',
+   'Ở đâu hệ thống kiểm tra quyền và điều kiện hiển thị trước khi trả dữ liệu cho giao diện?'],
+  ['SWD','CLASS-02','Sơ đồ lớp','Trung','NIC-10',
+   'LayoutDraft chứa các thành phần LayoutItem. Mỗi thành phần có thể có một VisibilityRule. PreviewService kiểm tra cấu hình và tạo bản xem trước.',
+   'So sánh tên lớp, thuộc tính và phương thức với sơ đồ dữ liệu cùng hai sơ đồ trình tự.'],
+  ['SWD','ERD-02','Quan hệ dữ liệu','Trung','NIC-10',
+   'Sơ đồ liên kết dữ liệu nháp với người sở hữu, công ty, biểu mẫu và trường Odoo. Các ký hiệu ở hai đầu đường nối cho biết số lượng bản ghi liên quan.',
+   'Trường được hiển thị và trường dùng trong điều kiện có cùng thuộc mô hình của biểu mẫu đã chọn không?'],
+  ['SWD','SEQ-Preview','Trình tự xem trước','Thịnh','NIC-11',
+   'Theo dõi yêu cầu từ UI-03 qua máy chủ đến Odoo rồi so sánh hai phản hồi tương ứng với R1 và R2. Xem trước chỉ đọc dữ liệu.',
+   'Với R2, máy chủ phải loại cả tên trường Email và giá trị khỏi phản hồi trước khi gửi về trình duyệt.'],
+  ['SWD','SEQ-Save','Trình tự lưu nháp','Thịnh','NIC-11',
+   'Từ UI-04, hệ thống kiểm tra quyền, nội dung, khóa yêu cầu và phiên bản trước khi lưu. Các nhánh mô tả lần gửi lại, xung đột và kết quả ghi thành công.',
+   'Gửi lại cùng yêu cầu có tạo bản ghi trùng không? Khi phiên bản thay đổi, bản mới có được giữ nguyên không?']
+];
+const el = id => document.getElementById(id);
+const pic = el('pic'), stage = el('stage'), select = el('picker');
+const pad = n => String(n).padStart(2,'0');
+const links=[];
+for (const [folder,title] of [['SRS','Đặc tả yêu cầu'],['SWD','Thiết kế phần mềm']]) {
+  const group=document.createElement('section'), heading=document.createElement('h3'), opt=document.createElement('optgroup');
+  group.className='group'; heading.textContent=opt.label=folder+' · '+title;
+  group.append(heading); el('index').append(group); select.append(opt);
+  diagrams.forEach(([dir,key,name],i)=>{
+    if (dir!==folder) return;
+    const a=document.createElement('a'), n=document.createElement('span');
+    n.textContent=pad(i+1); a.href='#'+key; a.append(n,name); group.append(a); links[i]=a;
+    opt.append(new Option(pad(i+1)+' · '+name,key));
+  });
+}
+let current=0, scale=1, fit=true;
+function resize(value, center=false) {
+  if (!pic.naturalWidth || !stage.clientWidth) return;
+  const target = stage.clientWidth/pic.naturalWidth;
+  const x=(stage.scrollLeft+stage.clientWidth/2)/Math.max(1,pic.clientWidth);
+  const y=(stage.scrollTop+stage.clientHeight/2)/Math.max(1,pic.clientHeight);
+  const min=Math.min(.25,target), max=Math.max(3,target);
+  scale=fit ? target : Math.max(min,Math.min(max,value));
+  pic.style.width=fit ? '100%' : Math.round(pic.naturalWidth*scale)+'px';
+  el('pct').textContent=Math.round(scale*100)+'%';
+  el('less').disabled=scale<=min+.001; el('more').disabled=scale>=max-.001;
+  if (center) {
+    stage.scrollLeft=Math.min(x,1)*pic.clientWidth-stage.clientWidth/2;
+    stage.scrollTop=Math.min(y,1)*pic.clientHeight-stage.clientHeight/2;
+  }
+}
+function show() {
+  current=Math.max(0,diagrams.findIndex(d=>'#'+d[1]===location.hash));
+  const [folder,key,name,person,ticket,description,review]=diagrams[current];
+  const file=folder+'/diagrams/'+key;
+  document.title=name+' • STD-MF-02'; select.value=key;
+  links.forEach((a,i)=>{if(i===current)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  el('meta').textContent=[key,person,ticket].join('   /   ');
+  el('name').textContent=name; el('desc').textContent=description; el('review').textContent=review;
+  el('counter').textContent=pad(current+1)+' / '+pad(diagrams.length);
+  el('prev').disabled=current===0; el('next').disabled=current===diagrams.length-1;
+  el('source').href=file+'.drawio'; el('source').download=key+'.drawio'; el('vector').href=file+'.svg';
+  stage.scrollTop=stage.scrollLeft=0; fit=true; pic.style.width='100%'; pic.hidden=false;
+  el('err').hidden=true; el('pct').textContent='…'; pic.alt=name+' · '+key+'. '+description;
+  pic.onload=()=>{resize(1);stage.scrollTop=stage.scrollLeft=0;};
+  pic.onerror=()=>{
+    el('pct').textContent='—'; el('err').textContent='Không mở được '+file+'.svg. Giữ tệp So-do.html cùng các thư mục SRS và SWD bên trong docs.';
+    pic.hidden=true; el('err').hidden=false;
+  };
+  pic.src=file+'.svg';
+}
+function step(delta){if(diagrams[current+delta]) location.hash=diagrams[current+delta][1]}
+el('prev').onclick=()=>step(-1); el('next').onclick=()=>step(1);
+select.onchange=()=>{location.hash=select.value};
+el('less').onclick=()=>{fit=false;resize(scale/1.25,true)};
+el('more').onclick=()=>{fit=false;resize(scale*1.25,true)};
+el('actual').onclick=()=>{fit=false;resize(1,true)};
+el('fit').onclick=()=>{fit=true;resize(1,true)};
+window.addEventListener('hashchange',show);
+window.addEventListener('resize',()=>resize(scale));
+show();
+</script>
+</body>
+</html>
