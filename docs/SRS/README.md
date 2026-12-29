@@ -22,6 +22,10 @@ Ví dụ, để chỉ hiện Điện thoại khi liên hệ là doanh nghiệp, 
 
 Dùng [ảnh PNG](diagrams/BFD-02.png) để chèn vào báo cáo. Để sửa sơ đồ, mở [tệp XML không nén](diagrams/BFD-02.xml) trong draw.io bằng **File → Open From → Device**. Sau khi sửa, xuất lại ảnh SVG và PNG cùng tên.
 
+## Ranh giới dữ liệu của STD-MF-02
+
+Phần ranh giới đọc và ghi được cập nhật trong [CTX-02](diagrams/CTX-02.svg), với [nguồn draw.io](diagrams/CTX-02.drawio). Người thiết kế gửi cấu hình cho STD-MF-02. Add-on đọc schema, quyền và mẫu được phép từ Odoo, chỉ ghi cấu hình gốc cùng tác động vào kho nháp khi lưu. Duyệt và công bố thuộc STD-MF-04. Xem [kết quả rà soát NIC-12](../meetings/2026-12-29-NIC-12-ra-soat-thiet-ke.md) trước khi dùng các hình để triển khai.
+
 ## Đọc giao diện theo một ví dụ
 
 ![Bốn màn hình chọn biểu mẫu, chỉnh sửa, xem trước và lưu nháp](diagrams/FLOW-02.svg)

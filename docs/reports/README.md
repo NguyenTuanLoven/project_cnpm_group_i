@@ -14,7 +14,14 @@
 - Giảng viên đã xác nhận [phạm vi toàn dự án](../README.md) gồm 5 luồng nghiệp vụ chính và 2 luồng AI. Sprint 3 tập trung vào STD-MF-02.
 - Thanh đã gửi [PR số 1 cho NIC-9](https://github.com/fitnguyenthaiz/project_cnpm_group_i/pull/1). [Nhận xét trên PR](https://github.com/fitnguyenthaiz/project_cnpm_group_i/pull/1#issuecomment-8156758328) đề nghị làm rõ quyền đọc trường dùng trong điều kiện, xử lý khi gửi lại yêu cầu lưu và cách quay lại sửa khi lưu thất bại. PR đang chờ cập nhật.
 
-## Việc tiếp theo
+## Rà soát NIC-12 ngày 29/12/2026
+
+- Thái đã cập nhật CTX-02 và PKG-02, đồng thời đối chiếu Fit-Gap, kiến trúc và bảng truy vết với bốn mã yêu cầu trọng tâm của STD-MF-02. Xem [báo cáo cá nhân](../individual/thai/NIC-12.md) và [phiếu rà soát](../meetings/2026-12-29-NIC-12-ra-soat-thiet-ke.md).
+- Đã đọc PR của Thanh và Tuấn, ghi các điểm còn cần hoàn thiện. Hai PR vẫn chưa gộp để tiếp tục kiểm tra nội dung.
+- G0-1 đã xác nhận phạm vi toàn dự án. G0-2 đến G0-6 còn nội dung cần chốt hoặc kiểm tra. Có thể chuẩn bị khung add-on và giao diện tĩnh, phần lưu nháp còn phụ thuộc thiết kế lịch sử khóa yêu cầu.
+- Studio Lab có kết quả kiểm tra sơ bộ từ lần thiết lập trước. Lượt này Docker Engine đang dừng và không có lần chạy Odoo mới. Cả 18 ca kiểm thử của add-on đồ án vẫn chưa chạy.
+
+## Phối hợp tiếp theo
 
 Từng thành viên đồng bộ fork, sửa hình và nội dung phụ trách trên nhánh riêng, rồi gửi PR. Trong buổi rà soát, nhóm cần xác nhận mẫu dữ liệu, chính sách quyền và cách xử lý bản nháp khi hai phiên cùng sửa. Khi lập kế hoạch cho các sprint sau, cần tính cả sáu luồng còn lại.
 
