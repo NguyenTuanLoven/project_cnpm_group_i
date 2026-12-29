@@ -4,12 +4,23 @@
 
 | Hình | Câu hỏi cần trả lời | Bản chỉnh sửa |
 |---|---|---|
+| [BFD-02 · Phân rã chức năng](diagrams/BFD-02.svg) | STD-MF-02 gồm những nhóm chức năng nào và mỗi nhóm làm gì? | [XML cho draw.io](diagrams/BFD-02.xml) |
 | [CTX-02 · Ngữ cảnh](diagrams/CTX-02.svg) | Ai tương tác với chức năng và Odoo cung cấp dữ liệu nào? | [draw.io](diagrams/CTX-02.drawio) |
 | [UC-02 · Ca sử dụng](diagrams/UC-02.svg) | Người thiết kế được làm gì trong phạm vi STD-MF-02? | [draw.io](diagrams/UC-02.drawio) |
 | [ACT-02 · Hoạt động](diagrams/ACT-02.svg) | Khi nào hệ thống từ chối, cảnh báo hoặc cho quay lại sửa? | [draw.io](diagrams/ACT-02.drawio) |
 | [FLOW-02 · Luồng màn hình](diagrams/FLOW-02.svg) | Người dùng bấm gì để đi từ màn hình này đến màn hình tiếp theo? | [draw.io](diagrams/FLOW-02.drawio) |
 
 Mã tệp `UC-02.drawio` chỉ sơ đồ ca sử dụng của **luồng số 02**. Bên trong sơ đồ, UC-01 đến UC-05 là năm thao tác do nhóm đặt mã nội bộ. Các mã chính thức của đề bài có tiền tố STD-.
+
+## Sơ đồ phân rã chức năng (BFD)
+
+![BFD của STD-MF-02 với năm nhóm chức năng và 25 chức năng con](diagrams/BFD-02.svg)
+
+Đọc từ ô trên cùng xuống từng nhánh. Năm nhánh tương ứng với UC-01 đến UC-05 trong [đặc tả](STD-MF-02.md). Mỗi đường nối thể hiện quan hệ giữa một nhóm và chức năng con. Các số như 3.1 và 3.2 giúp tra cứu khi thảo luận. Nhóm đề xuất cách chia 25 chức năng con này dựa trên yêu cầu và các tình huống kiểm thử.
+
+Ví dụ, để chỉ hiện Điện thoại khi liên hệ là doanh nghiệp, người thiết kế chọn trường Điện thoại ở mục 3.1 và trường xác định loại liên hệ ở mục 3.2. Khi xem trước, mục 4.2 giới hạn dữ liệu theo quyền, còn mục 4.3 áp dụng điều kiện vừa đặt. Nếu một trường bắt buộc bị ẩn mà vẫn trống, mục 4.4 cảnh báo và chặn duyệt. Lưu nháp ở nhánh 5 giữ nguyên biểu mẫu đang sử dụng. Việc duyệt và công bố thuộc STD-MF-04.
+
+Dùng [ảnh PNG](diagrams/BFD-02.png) để chèn vào báo cáo. Để sửa sơ đồ, mở [tệp XML không nén](diagrams/BFD-02.xml) trong draw.io bằng **File → Open From → Device**. Sau khi sửa, xuất lại ảnh SVG và PNG cùng tên.
 
 ## Đọc giao diện theo một ví dụ
 
