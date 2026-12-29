@@ -34,7 +34,7 @@ Mở [So-do.html](So-do.html) bằng trình duyệt để xem cả 10 sơ đồ 
 
 > Đây là bản thiết kế ban đầu để từng người kiểm tra, chỉnh sửa và gửi duyệt. Biểu mẫu liên hệ, hai vai trò mẫu và cách lưu là đề xuất. Nhóm chưa nghiệm thu thiết kế hoặc chạy thử tính năng STD-MF-02.
 
-**Bản in** [PDF 9 trang](reports/So-do-STD-MF-02.pdf) ghi lại các bản vẽ ngày 27/12/2026, trước khi bổ sung BFD. Trang 4 minh họa luồng màn hình. Khi cập nhật sơ đồ, giữ nền trắng, chữ đen, đường nét đơn giản và xuất lại ảnh cùng tên. PDF là bản chụp tại thời điểm xuất, không tự thay đổi theo tệp nguồn.
+[Bản in PDF 10 trang](reports/So-do-STD-MF-02.pdf) đã được xuất lại ngày 29/12/2026, gồm đủ các sơ đồ trong trình xem và có mục lục theo mã sơ đồ. Các nhãn luồng dùng chữ đen, không có nền che đường nối. Khi chỉnh sửa, giữ cách trình bày này và bố trí chữ cách mũi tên. Cần xuất lại SVG, PNG của BFD và PDF sau khi sửa tệp nguồn để các bản xem thống nhất.
 
 ## Phân công trong Sprint 3
 
