@@ -12,8 +12,8 @@ Phạm vi toàn đồ án đã được xác nhận gồm 5 luồng nghiệp v�
 
 | Tài liệu | Nội dung đã làm rõ |
 | --- | --- |
-| [CTX-02](../SRS/diagrams/CTX-02.svg) và [nguồn](../SRS/diagrams/CTX-02.drawio) | Dữ liệu người thiết kế gửi, dữ liệu Odoo được đọc, kết quả đã lọc, thao tác ghi nháp và ranh giới với MF-04. |
-| [PKG-02](../SWD/diagrams/PKG-02.svg) và [nguồn](../SWD/diagrams/PKG-02.drawio) | Gói giao diện, xử lý bố cục/xem trước, dữ liệu nháp, phân quyền và các phụ thuộc Odoo. Xem trước không gọi ghi nháp. |
+| [CTX-02](../SRS/diagrams/CTX-02.svg) và [nguồn](../SRS/diagrams/CTX-02.drawio) | Chốt ranh giới MF-02, đưa kho nháp vào trong hệ thống, phân biệt nền tảng Odoo, giới hạn cấu hình và các liên kết nghiệp vụ dự kiến MF-01/MF-06/MF-04. Bảy luồng dữ liệu D01–D07 có bảng giải thích kèm theo. |
+| [PKG-02](../SWD/diagrams/PKG-02.svg) và [nguồn](../SWD/diagrams/PKG-02.drawio) | Bổ sung điểm gọi nghiệp vụ và ba package con schema, kiểm tra cấu hình, xem trước. Các phụ thuộc tới dữ liệu nháp, quyền và ORM thể hiện rõ trách nhiệm đọc, ghi và kiểm tra lại cấu hình. |
 | [Fit-Gap](../SRS/Fit-Gap.md) | Tách điều đã quan sát với chính sách chờ chốt. Bổ sung hiện trạng Studio Lab và khác biệt đường dẫn add-on. |
 | [Thiết kế phần mềm](../SWD/README.md) | Bảng trách nhiệm đọc/ghi, giới hạn quyền và thứ tự chuẩn bị triển khai. |
 | [Truy vết](../SRS/Traceability.md) | Đối chiếu STD-FR-02, STD-MF-02, STD-RQ-CORE-02, STD-AC-02 với UC, UI, dữ liệu, sơ đồ và đủ 18 mã TC. |
@@ -22,7 +22,7 @@ Phạm vi toàn đồ án đã được xác nhận gồm 5 luồng nghiệp v�
 
 | Nội dung | Kết quả đối chiếu | Việc tiếp theo |
 | --- | --- | --- |
-| [Thanh · PR 1 · NIC-9](https://github.com/fitnguyenthaiz/project_cnpm_group_i/pull/1) | ACT/FLOW đã rõ bốn màn hình, lọc dữ liệu máy chủ, đổi vai trò và bỏ phản hồi đến muộn. [Góp ý đã đăng](https://github.com/fitnguyenthaiz/project_cnpm_group_i/pull/1#issuecomment-8156758328) còn ba điểm cần bổ sung. | Thể hiện TC-18 tại bước lọc. Thêm nhánh trả kết quả cũ khi gửi lại cùng yêu cầu và nhánh xung đột khóa. Nối lại đường quay về UI-04 hoặc đối chiếu dữ liệu khi lưu thất bại. Chưa gộp. |
+| [Thanh · PR 1 · NIC-9](https://github.com/fitnguyenthaiz/project_cnpm_group_i/pull/1) | Bản sửa mới đã xử lý cả ba [góp ý trước](https://github.com/fitnguyenthaiz/project_cnpm_group_i/pull/1#issuecomment-8156758328). Đã kiểm tra bước lọc TC-18, các nhánh gửi lại TC-16 và đường sửa khi thiếu dữ liệu/xung đột. | Phần sửa phù hợp thiết kế, xem [kết quả đối chiếu](2026-12-29-NIC-9-ra-soat-phan-hoi.md). Chính sách G0 và thiết kế lịch sử khóa tiếp tục được theo dõi theo người phụ trách. Chưa gộp. |
 | [Tuấn · PR 2 · NIC-8](https://github.com/fitnguyenthaiz/project_cnpm_group_i/pull/2) | Use Case và đặc tả đã tách năm thao tác, vai trò mẫu và MF-04. [Phản hồi G0 đã đăng](https://github.com/fitnguyenthaiz/project_cnpm_group_i/pull/2#issuecomment-8171298790) trả lời các câu hỏi cần chốt. | Cập nhật G0-1 đã xác nhận. Thay câu khẳng định cả nhóm đã thống nhất bằng trạng thái đề xuất ở G0-2 đến G0-5. Cập nhật hiện trạng mẫu chỉ có trong Lab. Cảnh báo trường bắt buộc phải tôn trọng quyền đọc. Chưa gộp. |
 
 Hai PR vẫn mở khi kiểm tra. Chưa có PR của Trung hoặc Thịnh trong danh sách PR đang mở ở thời điểm rà soát. Không kết luận hai thành viên chưa làm bài. Việc rà soát Class, ERD và hai Sequence dựa trên bản chung đang có.
@@ -49,4 +49,6 @@ Chưa đủ cơ sở kết luận toàn bộ thiết kế đã sẵn sàng để
 
 ## Kiểm tra tài liệu
 
-Kiểm tra nguồn XML và SVG hợp lệ, chiều mũi tên phụ thuộc, nhãn dữ liệu đọc/ghi, phạm vi MF-04 và các đường dẫn nội bộ. Mở ảnh xuất để kiểm tra chữ tiếng Việt, bố cục trắng đen và độ rõ của đường nối. Các kiểm tra này chỉ xác nhận chất lượng tài liệu.
+Kiểm tra nguồn XML và SVG hợp lệ, chiều mũi tên phụ thuộc, nhãn dữ liệu đọc/ghi, phạm vi MF-04 và các đường dẫn nội bộ. Mở ảnh xuất để kiểm tra chữ tiếng Việt, bố cục trắng đen và độ rõ của đường nối.
+
+Theo yêu cầu trình bày bổ sung, cả 10 sơ đồ trên máy dùng chữ đen và nhãn luồng không có nền. Đã bỏ các hình chữ nhật trắng sau nhãn, dời nhãn D06/D07, các nhãn phụ thuộc của PKG-02 và nhãn điều kiện/cảnh báo trong hai Sequence. Giữ nguyên nội dung nhãn và các điểm đầu, cuối của luồng. Tệp nguồn, SVG, PNG của BFD và PDF 10 trang đã được đồng bộ. Việc chỉnh định dạng các sơ đồ chung không đưa nội dung mới từ PR thành viên vào nhánh. Các kiểm tra này chỉ xác nhận chất lượng tài liệu.

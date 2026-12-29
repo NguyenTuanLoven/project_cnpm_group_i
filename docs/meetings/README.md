@@ -4,6 +4,8 @@
 
 [Phiếu rà soát của Thái](2026-12-29-NIC-12-ra-soat-thiet-ke.md) ghi kết quả đối chiếu các sơ đồ, liên kết PR đã đọc, điểm cần phối hợp và phần có thể chuẩn bị để code. Đây là kết quả rà soát tài liệu, chưa ghi nhận cuộc họp hoặc xác nhận tập thể.
 
+[Đối chiếu bản sửa của Thanh](2026-12-29-NIC-9-ra-soat-phan-hoi.md) ghi nhận ba góp ý về quyền trường nguồn, yêu cầu gửi lại và đường sửa lỗi đã được xử lý đúng trong thiết kế. PR tiếp tục chờ quyết định duyệt và gộp.
+
 ## Phạm vi đã xác nhận trước cuộc họp
 
 Ngày 28/12/2026, Thái thông báo đã xác nhận với giảng viên về phạm vi nghiệm thu. Dự án Studio gồm **5 luồng nghiệp vụ chính (STD-MF-01 đến STD-MF-05) và 2 luồng AI (STD-MF-06 và STD-MF-07)**. Các sơ đồ trong NIC-9 tập trung vào STD-MF-02. Xem [danh sách bảy luồng](../README.md).

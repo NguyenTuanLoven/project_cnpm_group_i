@@ -18,6 +18,9 @@
 
 - Thái đã cập nhật CTX-02 và PKG-02, đồng thời đối chiếu Fit-Gap, kiến trúc và bảng truy vết với bốn mã yêu cầu trọng tâm của STD-MF-02. Xem [báo cáo cá nhân](../individual/thai/NIC-12.md) và [phiếu rà soát](../meetings/2026-12-29-NIC-12-ra-soat-thiet-ke.md).
 - Đã đọc PR của Thanh và Tuấn, ghi các điểm còn cần hoàn thiện. Hai PR vẫn chưa gộp để tiếp tục kiểm tra nội dung.
+
+- Trong lần đối chiếu tiếp theo cùng ngày, Thanh đã cập nhật ACT-02 và báo cáo NIC-9, đáp ứng ba góp ý về quyền trường nguồn, yêu cầu gửi lại và đường sửa lỗi. Xem [kết quả rà soát phản hồi](../meetings/2026-12-29-NIC-9-ra-soat-phan-hoi.md). CTX-02 và PKG-02 cũng được bổ sung ranh giới, luồng dữ liệu và trách nhiệm của các package con.
+- Đã thống nhất cách trình bày cả 10 sơ đồ trên máy, dùng chữ đen, nhãn luồng không có nền và dời các nhãn giao với đường nối. Tệp nguồn, SVG, PNG của BFD và PDF 10 trang được cập nhật cùng lượt. Nội dung của các PR vẫn được rà soát riêng, chưa gộp vào bản chung.
 - G0-1 đã xác nhận phạm vi toàn dự án. G0-2 đến G0-6 còn nội dung cần chốt hoặc kiểm tra. Có thể chuẩn bị khung add-on và giao diện tĩnh, phần lưu nháp còn phụ thuộc thiết kế lịch sử khóa yêu cầu.
 - Studio Lab có kết quả kiểm tra sơ bộ từ lần thiết lập trước. Lượt này Docker Engine đang dừng và không có lần chạy Odoo mới. Cả 18 ca kiểm thử của add-on đồ án vẫn chưa chạy.
 

@@ -4,7 +4,7 @@
 
 ## Ranh giới xử lý
 
-Người thiết kế làm việc với bố cục tạm, xem trước theo quyền rồi lưu bản nháp kèm mô tả tác động. [Sơ đồ ngữ cảnh](../SRS/diagrams/CTX-02.svg) tách ba loại dữ liệu gồm mô tả biểu mẫu và quyền được đọc từ Odoo, dữ liệu giả dùng trong từng lần xem trước, cùng cấu hình được ghi vào kho nháp.
+Người thiết kế làm việc với bố cục tạm, xem trước theo quyền rồi lưu bản nháp kèm mô tả tác động. [Sơ đồ ngữ cảnh](../SRS/diagrams/CTX-02.svg) lấy riêng STD-MF-02 làm ranh giới. Bên ngoài gồm người thiết kế, nền tảng Odoo và thiết lập giới hạn Studio. Các luồng MF-01, MF-06 và MF-04 xuất hiện ở mức liên kết nghiệp vụ dự kiến. Dữ liệu nháp nằm bên trong ranh giới MF-02.
 
 Việc tạo trường thuộc STD-MF-01. Duyệt và công bố thuộc STD-MF-04. MF-02 không có thao tác áp bố cục vào view đang dùng. Điểm trao đổi dự kiến với MF-04 là mã bản nháp, cấu hình, căn cứ nền, mô tả tác động và cảnh báo. Hợp đồng tích hợp này cần kiểm tra tiếp khi thiết kế MF-04.
 
@@ -12,11 +12,12 @@ Việc tạo trường thuộc STD-MF-01. Duyệt và công bố thuộc STD-MF-
 
 ![Các package của add-on và các dịch vụ nền Odoo](diagrams/PKG-02.svg)
 
-Mũi tên nét đứt đi từ gói sử dụng đến gói được sử dụng. Hình mô tả quan hệ phụ thuộc, thứ tự xử lý chi tiết nằm trong hai Sequence. Odoo Web và ORM là dịch vụ nền của cùng hệ thống, không yêu cầu tách máy chủ.
+Mũi tên nét đứt đi từ gói sử dụng đến gói được sử dụng. Các package lồng trong gói xử lý bố cục tách trách nhiệm đọc schema, kiểm tra cấu hình và xem trước. Hình mô tả quan hệ phụ thuộc, thứ tự xử lý chi tiết nằm trong hai Sequence. Odoo Web và ORM là dịch vụ nền của cùng hệ thống, không yêu cầu tách máy chủ.
 
 | Gói | Trách nhiệm và dữ liệu | Giới hạn cần giữ |
 | --- | --- | --- |
 | Giao diện · `views/static` | UI-01 chọn form. UI-02 giữ cấu hình đang sửa. UI-03 nhận kết quả đã lọc. UI-04 gửi cấu hình gốc và tác động để lưu. | Xóa kết quả cũ khi đổi vai trò/mẫu và bỏ phản hồi đến muộn. Không dùng phản hồi đã lọc của R2 thay cấu hình gốc để lưu. |
+| Điểm gọi nghiệp vụ · model methods | Nhóm các điểm gọi `get_form_schema`, `PreviewService.preview` và `LayoutDraft.save_draft` theo hợp đồng dự kiến. Điều phối sang xử lý bố cục hoặc dữ liệu nháp. | Đây là nhóm trách nhiệm logic, không yêu cầu tạo controller, server hoặc lớp trung gian mới. Mỗi phương thức công khai phải xác minh người gọi và công ty. |
 | Xử lý bố cục và xem trước · `services` | `get_form_schema` đọc schema. `validate` đối chiếu trường, kiểu, widget và điều kiện. `preview` dựng kết quả cho mẫu được phép. | Xem trước chỉ đọc. Không tự tạo nháp. Không nhận mã tùy ý hoặc bản ghi ngoài danh sách được cấp. |
 | Dữ liệu nháp · `models` | `LayoutDraft.save_draft` gọi kiểm tra cấu hình, quyền và phiên bản rồi ghi nháp, các mục, điều kiện cùng mô tả tác động qua ORM. | Ghi nguyên tử. Cơ chế lưu lịch sử khóa yêu cầu còn chờ G0-5. Giữ nguyên dữ liệu nghiệp vụ và view đang dùng. |
 | Phân quyền · `security` | Nhóm, ACL, record rules và các kiểm tra quyền tại điểm đọc/ghi. Lấy người gọi và công ty từ phiên máy chủ. | Vai trò mẫu chỉ giới hạn thêm quyền. Kiểm tra quyền cả khi gọi trực tiếp phương thức. Không dùng nâng quyền để dựng kết quả xem trước. |
@@ -24,6 +25,20 @@ Mũi tên nét đứt đi từ gói sử dụng đến gói được sử dụng
 | Odoo · `web` | Cung cấp khung giao diện và lời gọi đến model phía máy chủ. | Ẩn nút chỉ hỗ trợ giao diện. Quyền thực tế vẫn được kiểm tra tại máy chủ. |
 
 `security/` chứa khai báo quyền. Phần kiểm tra dữ liệu nhạy cảm vẫn phải chạy trong phương thức máy chủ, không thể chỉ dựa vào việc hiển thị menu.
+
+Ba package con trong phần xử lý bố cục có trách nhiệm riêng.
+
+| Package con | Đầu vào và kết quả | Yêu cầu liên quan |
+| --- | --- | --- |
+| Schema biểu mẫu | View được cấp quyền và mô tả sau kế thừa → schema, trường hợp lệ, widget và căn cứ nền. | STD-MF-02 bước 1, TC-01, TC-02 |
+| Kiểm tra cấu hình | Cấu hình gốc cùng danh sách cho phép → lỗi trường/kiểu/widget/toán tử hoặc cấu hình hợp lệ. | STD-RQ-CORE-02, TC-03 đến TC-07 |
+| Xem trước | Cấu hình hợp lệ, mã vai trò, mã mẫu và quyền thật → kết quả đã lọc và cảnh báo theo quyền. | STD-AC-02, TC-08 đến TC-12, TC-18 |
+
+Gói dữ liệu nháp sử dụng lại phần kiểm tra cấu hình và kiểm tra quyền trước khi ghi. Chức năng xem trước không phụ thuộc thao tác ghi nháp. Các mũi tên đi tới ORM lần lượt phục vụ đọc dữ liệu nền, kiểm tra quyền và ghi dữ liệu custom. Lịch sử yêu cầu lưu vẫn là thiết kế đề xuất cần Trung và Thịnh thống nhất ở G0-5.
+
+Trong gói xử lý bố cục, phần xem trước phụ thuộc phần kiểm tra cấu hình. Phần kiểm tra cấu hình dựa vào schema và danh mục được phép đã đọc từ form. Các quan hệ này cũng được thể hiện bằng mũi tên giữa ba package con.
+
+Sơ đồ package không liệt kê file cấu hình, demo hoặc từng lớp kiểm thử vì các nội dung đó thuộc cách tổ chức mã nguồn và kế hoạch kiểm thử. Các model nháp được tạo trong add-on, cùng một cơ sở dữ liệu Odoo với model native. MF-04 tiếp nhận bản nháp qua hợp đồng nghiệp vụ riêng, không phải package được gọi để công bố trong MF-02.
 
 ## Quy tắc đọc và ghi
 

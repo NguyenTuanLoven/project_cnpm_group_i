@@ -6,11 +6,12 @@
 
 | Nội dung | Kết quả và lý do |
 | --- | --- |
-| Sơ đồ ngữ cảnh | Cập nhật [CTX-02.svg](../../SRS/diagrams/CTX-02.svg) và [nguồn draw.io](../../SRS/diagrams/CTX-02.drawio), thể hiện rõ dữ liệu đọc từ Odoo và dữ liệu chỉ ghi vào kho nháp. |
-| Sơ đồ gói | Cập nhật [PKG-02.svg](../../SWD/diagrams/PKG-02.svg) và [nguồn draw.io](../../SWD/diagrams/PKG-02.drawio), làm rõ gói giao diện, xem trước/kiểm tra cấu hình, nháp, phân quyền và ORM. |
+| Sơ đồ ngữ cảnh | Cập nhật [CTX-02.svg](../../SRS/diagrams/CTX-02.svg) và [nguồn draw.io](../../SRS/diagrams/CTX-02.drawio), xác định một ranh giới MF-02, bảy luồng dữ liệu và các kết nối nghiệp vụ dự kiến. Kho nháp được đặt bên trong ranh giới. |
+| Sơ đồ gói | Cập nhật [PKG-02.svg](../../SWD/diagrams/PKG-02.svg) và [nguồn draw.io](../../SWD/diagrams/PKG-02.drawio), tách điểm gọi nghiệp vụ, các package con schema/kiểm tra cấu hình/xem trước, dữ liệu nháp, phân quyền và ORM. |
 | Quyết định trước code | Cập nhật [Fit-Gap](../../SRS/Fit-Gap.md), giữ G0-1 đã xác nhận và trạng thái chờ của những chính sách chưa được nhóm chốt. |
 | Kiến trúc và truy vết | Cập nhật [SWD](../../SWD/README.md) và [Traceability](../../SRS/Traceability.md), đối chiếu dữ liệu, thao tác, màn hình và đủ mã TC-01 đến TC-18. |
 | Rà soát bài thành viên | Đọc [PR Thanh](https://github.com/fitnguyenthaiz/project_cnpm_group_i/pull/1) và [PR Tuấn](https://github.com/fitnguyenthaiz/project_cnpm_group_i/pull/2), ghi kết quả trong [phiếu rà soát](../../meetings/2026-12-29-NIC-12-ra-soat-thiet-ke.md). Hai PR vẫn chưa gộp. |
+| Trình bày bộ sơ đồ | Chuẩn hóa chữ đen và nhãn luồng không có nền trên cả 10 sơ đồ. Dời các nhãn giao đường nối, đồng bộ nguồn chỉnh sửa, SVG, PNG của BFD và [PDF 10 trang](../../reports/So-do-STD-MF-02.pdf). Giữ nguyên nội dung luồng trong bản chung. |
 
 ## Cách đối chiếu với đề bài
 
@@ -30,7 +31,7 @@ Docker Engine đang dừng ở lượt rà soát này. Không có kết quả ch
 
 ## Liên kết góp ý và phối hợp tiếp
 
-- [Góp ý PR Thanh](https://github.com/fitnguyenthaiz/project_cnpm_group_i/pull/1#issuecomment-8156758328) còn TC-18, gửi lại yêu cầu và đường sửa khi lưu thất bại.
+- [Góp ý PR Thanh](https://github.com/fitnguyenthaiz/project_cnpm_group_i/pull/1#issuecomment-8156758328) đã được phản hồi bằng bản sửa phù hợp. [Phiếu đối chiếu](../../meetings/2026-12-29-NIC-9-ra-soat-phan-hoi.md) ghi bằng chứng của TC-18, gửi lại yêu cầu và đường sửa lỗi lưu. PR vẫn chưa gộp.
 - [Phản hồi PR Tuấn](https://github.com/fitnguyenthaiz/project_cnpm_group_i/pull/2#issuecomment-8171298790) giải thích vai trò, trường, widget, phạm vi và hiện trạng môi trường.
 - Trung và Thịnh hoàn thiện thiết kế dữ liệu, Sequence cùng chính sách gửi lại. Thái tổng hợp kết luận sau khi nhận xác nhận. Việc nghiệm thu toàn bộ thiết kế vẫn còn mở.
 
